@@ -1,4 +1,6 @@
-package linkedlist;
+package linkedlist.basic;
+
+import linkedlist.ListNode;
 
 /*
  * Implementation of a Singly Linked List.

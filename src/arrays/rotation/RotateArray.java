@@ -1,3 +1,5 @@
+package arrays.rotation;
+
 import java.util.Arrays;
 
 public class RotateArray {

@@ -1,4 +1,4 @@
-package arrays;
+package arrays.basics;
 
 import java.util.ArrayList;
 import java.util.List;

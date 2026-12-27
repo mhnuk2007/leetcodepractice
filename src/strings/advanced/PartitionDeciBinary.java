@@ -1,3 +1,5 @@
+package strings.advanced;
+
 public class PartitionDeciBinary {
     public int minPartitions(String n) {
         int max = 0;

@@ -1,4 +1,4 @@
-package strings;
+package strings.advanced;
 
 /**
  * LeetCode 1689: Partitioning Into Minimum Number Of Deci-Binary Numbers

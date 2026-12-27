@@ -1,4 +1,4 @@
-package arrays;
+package arrays.rotation;
 
 public class RotateFunction {
     public static int maxRotateFunction(int[] nums) {

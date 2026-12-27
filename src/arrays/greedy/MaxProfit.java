@@ -1,3 +1,5 @@
+package arrays.greedy;
+
 public class MaxProfit {
     public static int maxProfit(int[] prices) {
         int maxProfit = 0;

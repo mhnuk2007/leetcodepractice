@@ -1,4 +1,4 @@
-package arrays;
+package arrays.matrix;
 
 /**
  * LeetCode 1582: Special Positions in a Binary Matrix

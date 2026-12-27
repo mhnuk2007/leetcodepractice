@@ -1,4 +1,4 @@
-package linkedlist;
+package linkedlist.advanced;
 
 /**
  * GeeksforGeeks Problem: Split a Circular Linked List into two halves

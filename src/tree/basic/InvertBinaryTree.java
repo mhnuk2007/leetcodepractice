@@ -1,4 +1,4 @@
-package tree;
+package tree.basic;
 
 /**
  * LeetCode 226 — Invert Binary Tree

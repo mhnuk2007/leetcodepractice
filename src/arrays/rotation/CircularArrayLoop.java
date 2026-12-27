@@ -1,4 +1,4 @@
-package arrays;
+package arrays.rotation;
 
 /**
  * LeetCode 457: Circular Array Loop

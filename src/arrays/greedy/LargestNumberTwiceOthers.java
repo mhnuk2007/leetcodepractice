@@ -1,4 +1,4 @@
-package arrays;
+package arrays.greedy;
 
 import java.util.Arrays;
 

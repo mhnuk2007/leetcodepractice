@@ -1,4 +1,4 @@
-package binarysearch;
+package binarysearch.advanced;
 
 import java.util.List;
 import java.util.ArrayList;

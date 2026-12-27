@@ -1,4 +1,6 @@
-package linkedlist;
+package linkedlist.operations;
+
+import linkedlist.ListNode;
 
 /**
  * LeetCode 21 - Merge Two Sorted Lists

@@ -1,4 +1,4 @@
-package binarysearch;
+package binarysearch.rotated;
 
 /**
  * LC 153 — Find Minimum in Rotated Sorted Array

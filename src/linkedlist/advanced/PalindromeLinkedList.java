@@ -1,4 +1,6 @@
-package linkedlist;
+package linkedlist.advanced;
+
+import linkedlist.ListNode;
 
 /**
  * LeetCode 234: Palindrome Linked List

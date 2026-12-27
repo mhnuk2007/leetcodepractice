@@ -1,4 +1,4 @@
-package strings;
+package strings.advanced;
 
 /**
  * LeetCode 3: Longest Substring Without Repeating Characters

@@ -1,4 +1,6 @@
-package linkedlist;
+package linkedlist.cycles;
+
+import linkedlist.ListNode;
 
 import java.util.HashSet;
 import java.util.Set;

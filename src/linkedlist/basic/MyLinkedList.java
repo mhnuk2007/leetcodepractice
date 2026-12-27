@@ -1,4 +1,4 @@
-package linkedlist;
+package linkedlist.basic;
 
 /**
  * LeetCode 707: Design Linked List

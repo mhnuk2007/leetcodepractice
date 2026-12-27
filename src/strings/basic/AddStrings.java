@@ -1,4 +1,4 @@
-package strings;
+package strings.basic;
 
 /**
  * LeetCode 415 - Add Strings

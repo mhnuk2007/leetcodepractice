@@ -1,4 +1,4 @@
-package strings;
+package strings.basic;
 
 /**
  * LeetCode 151 - Reverse Words in a String

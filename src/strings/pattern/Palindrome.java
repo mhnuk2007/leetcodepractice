@@ -1,4 +1,4 @@
-package strings;
+package strings.pattern;
 
 import java.util.Scanner;
 

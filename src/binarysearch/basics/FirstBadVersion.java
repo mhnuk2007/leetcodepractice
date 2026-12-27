@@ -1,4 +1,4 @@
-package binarysearch;
+package binarysearch.basics;
 
 /**
  * LeetCode 278 — First Bad Version

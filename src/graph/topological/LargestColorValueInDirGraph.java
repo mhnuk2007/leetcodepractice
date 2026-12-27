@@ -1,4 +1,4 @@
-package graph;
+package graph.topological;
 
 public class LargestColorValueInDirGraph {
     public int largestPathValue(String colors, int[][] edges) {

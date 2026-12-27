@@ -1,4 +1,4 @@
-package tree;
+package tree.traversal;
 
 import java.util.ArrayDeque;
 import java.util.ArrayList;

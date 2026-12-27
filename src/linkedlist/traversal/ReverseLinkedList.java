@@ -1,4 +1,6 @@
-package linkedlist;
+package linkedlist.traversal;
+
+import linkedlist.ListNode;
 
 /**
  * LeetCode 206: Reverse Linked List

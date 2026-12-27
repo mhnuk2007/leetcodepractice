@@ -1,4 +1,4 @@
-package dp;
+package dp.knapsack;
 
 /**
  * LeetCode 416 - Partition Equal Subset Sum

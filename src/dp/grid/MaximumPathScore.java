@@ -1,4 +1,4 @@
-package dp;
+package dp.grid;
 
 import java.util.Arrays;
 

@@ -1,4 +1,4 @@
-package graph;
+package graph.shortestpath;
 
 import java.util.ArrayDeque;
 import java.util.ArrayList;

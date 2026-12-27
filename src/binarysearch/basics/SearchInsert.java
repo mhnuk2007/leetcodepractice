@@ -1,4 +1,4 @@
-package binarysearch;
+package binarysearch.basics;
 
 /**
  * LeetCode 35 — Search Insert Position

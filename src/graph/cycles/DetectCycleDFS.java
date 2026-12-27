@@ -1,4 +1,6 @@
-package graph;
+package graph.cycles;
+
+import graph.traversal.GraphSimple;
 
 public class DetectCycleDFS {
     private static boolean hasCycle(GraphSimple graph) {
