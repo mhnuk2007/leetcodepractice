@@ -1,8 +1,9 @@
-# Java DSA — 180+ LeetCode Problems & 330 Java DSA Files
+# Java DSA — LeetCode practice in Java
+
+**December 27, 2026** · [131 recovered Java solutions](docs/recovered-java.md) from a profile with 350 solved problems. The recovery adds 131 solution classes and four node types. Profile totals include all languages.
 
 > **Pattern-based interview preparation in Java.**
-> Structured by topic and algorithm pattern, tracked by progress, built for FAANG-level readiness.
->
+> Structured by topic and algorithm pattern, tracked by progress, built for FAANG-level readiness.>
 > ✨ **Recently reorganized** (May 2026): 40+ subcategories for pattern-based learning. See [Folder Structure](#folder-structure-with-subcategories) below.
 
 **Author:** Mohan Lal &nbsp;·&nbsp; **GitHub / LeetCode:** [mhnuk2007](https://github.com/mhnuk2007) &nbsp;·&nbsp; **Language:** Java
@@ -45,11 +46,10 @@
 
 ## Quick Start
 
-Welcome! This repository contains **180+ tracked LeetCode solutions and 330 Java DSA files organized by algorithm patterns**.
+Use the [recovery index](docs/recovered-java.md) to find the new solutions by LeetCode ID. The folder counts and study tables below reflect the July 2026 snapshot.
 
 ### 📂 How to Navigate
-- **Just starting?** Check `src/arrays101/` for beginner problems
-- **Need rotation array problems?** Go to `src/arrays/rotation/`
+- **Just starting?** Check `src/arrays101/` for beginner problems- **Need rotation array problems?** Go to `src/arrays/rotation/`
 - **Learning knapsack DP?** Go to `src/dp/knapsack/`
 - **Studying graph traversal?** Go to `src/graph/traversal/`
 
@@ -178,10 +178,11 @@ src/_sandbox/                [2 files  — Main.java, Solution.java]
 
 ## Progress Overview
 
+The [December recovery](docs/recovered-java.md) covers 131 of 131 targeted problems. The historical tracker below overlaps with this list and should be counted separately.
+
 > Last updated: July 19, 2026. File count is 330 (verified from directory tree). Progress tracker corrected for LC 105, LC 1770, and LC 2461. Graphs section reflects completed concept files plus LC 695. Trie updated after LC 208 and LC 212 completion. DP updated with 0-1 Knapsack, Unbounded Knapsack, Longest Common Substring, 53, 198, 416, 494, 518, 740, 746, 1137, 1143, 1770, 3129, 3130, 95, and 96. Trees updated with 105, 106, 112, 113, 235, 236. Strings updated with 796.
 
-| #   | Category              | Done    | Total   | Progress             |
-|-----|-----------------------|---------|---------|----------------------|
+| #   | Category              | Done    | Total   | Progress             ||-----|-----------------------|---------|---------|----------------------|
 | 1   | Arrays & Two Pointers | 55      | 55      | `██████████` 100%    |
 | 2   | Sliding Window        | 7       | 19      | `████░░░░░░` 37%     |
 | 3   | Strings               | 17      | 28      | `██████░░░░` 61%     |
@@ -976,10 +977,9 @@ src/
 └── _sandbox/            # Main.java, Solution.java — scratch space (2 files)
 ```
 
-**Total: 330 Java files** (verified July 19, 2026 from `tree /f` output)
+**July snapshot: 330 Java files** (verified July 19, 2026 from `tree /f` output)
 
 ---
-
 ## Problem-Solving Philosophy
 
 - Brute force first → optimize step by step
@@ -1013,4 +1013,4 @@ Code in this repository is provided as-is for learning. Use at your own risk.
 
 ---
 
-*Last updated: July 19, 2026 — file count and folder statistics refreshed against the latest repository tree (330 files); problem-set table formatting and alignment corrected throughout.*
+*Historical tracker updated: July 19, 2026 — file count and folder statistics refreshed against the latest repository tree (330 files); problem-set table formatting and alignment corrected throughout.*
