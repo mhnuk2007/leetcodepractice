@@ -1,4 +1,4 @@
-package arrays;
+package arrays.prefix;
 
 /**
  * LeetCode 42 - Trapping Rain Water

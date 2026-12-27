@@ -1,4 +1,4 @@
-package graph;
+package graph.unionfind;
 
 import java.util.ArrayList;
 import java.util.List;

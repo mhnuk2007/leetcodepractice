@@ -1,4 +1,4 @@
-package strings;
+package strings.basic;
 
 public class SplitString {
     public static void main(String[] args) {

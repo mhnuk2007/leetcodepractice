@@ -1,3 +1,5 @@
+package arrays.greedy;
+
 public class MajorityElement {
     public static int majorityElement(int[] nums) {
         int count = 0, candidate = 0;

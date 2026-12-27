@@ -1,4 +1,4 @@
-package strings;
+package strings.basic;
 
 import java.math.BigInteger;
 

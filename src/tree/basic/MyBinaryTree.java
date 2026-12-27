@@ -1,4 +1,4 @@
-package tree;
+package tree.basic;
 
 import java.util.ArrayList;
 import java.util.List;

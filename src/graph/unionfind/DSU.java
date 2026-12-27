@@ -1,4 +1,4 @@
-package graph;
+package graph.unionfind;
 
 public class DSU {
     int[] parent;

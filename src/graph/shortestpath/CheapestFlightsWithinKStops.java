@@ -1,3 +1,5 @@
+package graph.shortestpath;
+
 import java.util.*;
 
 public class CheapestFlightsWithinKStops {

@@ -1,4 +1,4 @@
-package dp;
+package dp.subsequence;
 
 /**
  * LeetCode 1143 - Longest Common Subsequence

@@ -1,4 +1,4 @@
-package graph;
+package graph.cycles;
 
 import java.util.ArrayList;
 import java.util.List;

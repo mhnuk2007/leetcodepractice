@@ -1,4 +1,6 @@
-package graph;
+package graph.mst;
+
+import graph.unionfind.DSU;
 
 import java.util.Arrays;
 

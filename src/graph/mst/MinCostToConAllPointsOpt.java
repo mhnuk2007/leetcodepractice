@@ -1,4 +1,4 @@
-package graph;
+package graph.mst;
 
 import java.util.Arrays;
 

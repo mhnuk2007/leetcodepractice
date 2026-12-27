@@ -1,4 +1,4 @@
-package graph;
+package graph.traversal;
 
 public class DfsTraversal {
     private static void dfs(GraphSimple graph){

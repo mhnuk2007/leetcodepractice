@@ -1,0 +1,17 @@
+package strings.parentheses;
+
+// LeetCode 1614 · Maximum Nesting Depth of the Parentheses
+public class MaximumNestingDepthOfTheParentheses {
+    public int maxDepth(String s) {
+        int depth = 0, max = 0;
+        for (int i = 0; i < s.length(); i++) {
+            char c = s.charAt(i);
+            if (c == '(') {
+                max = Math.max(max, ++depth);
+            } else if (c == ')') {
+                depth--;
+            }
+        }
+        return max;
+    }
+}

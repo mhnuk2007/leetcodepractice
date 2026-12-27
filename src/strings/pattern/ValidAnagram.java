@@ -1,4 +1,4 @@
-package strings;
+package strings.pattern;
 
 /**
  * LeetCode 242: Valid Anagram

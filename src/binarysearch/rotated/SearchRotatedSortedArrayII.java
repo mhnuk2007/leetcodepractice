@@ -1,4 +1,4 @@
-package binarysearch;
+package binarysearch.rotated;
 
 /**
  * LeetCode 81 — Search in Rotated Sorted Array II

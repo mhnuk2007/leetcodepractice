@@ -1,4 +1,4 @@
-package strings;
+package strings.pattern;
 
 public class PalindromeI {
     public static void main(String[] args) {

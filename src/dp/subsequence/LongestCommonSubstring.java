@@ -1,4 +1,4 @@
-package dp;
+package dp.subsequence;
 
 /**
  * Longest Common Substring (Classic Interview Problem)

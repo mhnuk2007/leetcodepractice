@@ -1,4 +1,4 @@
-package dp;
+package dp.linear;
 
 import java.util.Arrays;
 

@@ -1,4 +1,4 @@
-package strings;
+package strings.pattern;
 
 /**
  * HackerRank Problem: Java Substring Comparisons

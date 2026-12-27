@@ -1,4 +1,4 @@
-package arrays;
+package arrays.basics;
 
 /**
  * LeetCode 1672: Richest Customer Wealth

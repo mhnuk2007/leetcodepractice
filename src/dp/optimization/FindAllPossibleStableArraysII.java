@@ -1,4 +1,4 @@
-package dp;
+package dp.optimization;
 
 /**
  * LeetCode 3130: Find All Possible Stable Binary Arrays II

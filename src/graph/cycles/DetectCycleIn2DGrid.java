@@ -1,4 +1,4 @@
-package graph;
+package graph.cycles;
 
 /**
  * Solution for the detect cycles in a 2D grid of characters (Leetcode: 1559).

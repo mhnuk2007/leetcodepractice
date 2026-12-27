@@ -1,4 +1,4 @@
-package linkedlist;
+package linkedlist.operations;
 
 /**
  * LeetCode 2 - Add Two Numbers

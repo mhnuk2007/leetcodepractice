@@ -1,4 +1,6 @@
-package linkedlist;
+package linkedlist.basic;
+
+import linkedlist.ListNode;
 
 public class DeleteNode {
     /**

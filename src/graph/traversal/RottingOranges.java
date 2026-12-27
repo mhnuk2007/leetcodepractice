@@ -1,4 +1,4 @@
-package graph;
+package graph.traversal;
 
 import java.util.ArrayDeque;
 import java.util.Queue;

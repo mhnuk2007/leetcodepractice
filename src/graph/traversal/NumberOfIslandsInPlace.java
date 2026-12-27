@@ -1,4 +1,4 @@
-package graph;
+package graph.traversal;
 
 public class NumberOfIslandsInPlace {
     public static int numIslands(char[][] grid) {

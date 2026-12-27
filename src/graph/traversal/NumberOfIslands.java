@@ -1,4 +1,4 @@
-package graph;
+package graph.traversal;
 
 /**
  * LeetCode 200 - Number of Islands

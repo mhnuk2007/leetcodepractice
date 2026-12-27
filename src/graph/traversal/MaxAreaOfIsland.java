@@ -1,4 +1,4 @@
-package graph;
+package graph.traversal;
 
 public class MaxAreaOfIsland {
     final static int[][] DIRECTIONS = {{-1, 0}, {1, 0}, {0, -1}, {0, 1}};

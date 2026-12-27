@@ -1,4 +1,4 @@
-package strings;
+package strings.pattern;
 
 /**
  * LeetCode 125: Valid Palindrome

@@ -1,3 +1,5 @@
+package graph.mst;
+
 public class MaximizeSpanningTreeStability {
     public static int maxStability(int n, int[][] edges, int k) {
 

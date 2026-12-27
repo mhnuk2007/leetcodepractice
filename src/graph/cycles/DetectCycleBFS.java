@@ -1,4 +1,6 @@
-package graph;
+package graph.cycles;
+
+import graph.traversal.GraphSimple;
 
 import java.util.ArrayDeque;
 import java.util.Queue;

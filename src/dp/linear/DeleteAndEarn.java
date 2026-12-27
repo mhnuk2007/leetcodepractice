@@ -1,4 +1,4 @@
-package dp;
+package dp.linear;
 
 /**
  * LeetCode 740 - Delete and Earn

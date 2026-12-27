@@ -1,4 +1,4 @@
-package dp;
+package dp.linear;
 
 /**
  * LeetCode 1770 - Maximum Score from Performing Multiplication Operations

@@ -1,4 +1,6 @@
-package linkedlist;
+package linkedlist.operations;
+
+import linkedlist.ListNode;
 
 public class RemoveNthNodeFromEnd {
     public static void main(String[] args) {

@@ -1,4 +1,4 @@
-package dp;
+package dp.memoization;
 
 import java.util.HashMap;
 import java.util.Map;
