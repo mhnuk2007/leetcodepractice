@@ -1,335 +1,137 @@
-# 🎯 LeetCode Practice Repository - Reorganization Summary
-
-**Date:** July 17, 2026  
-**Status:** ✅ ACTIVE - Repository remains organized, with updated documentation and verified Java solutions
-
----
-
-## 📋 Executive Summary
-
-Your DSA repository has been **professionally reorganized** into a FAANG-interview-ready structure with pattern-based subcategories. All files have been carefully moved to improve learning efficiency and long-term maintainability.
-
-### Key Achievements:
-✅ Created **9 major subcategory packages**  
-✅ Moved **65+ files** to pattern-based folders  
-✅ Fixed **2 typos** in file names  
-✅ Cleaned **root directory** (moved 8 misplaced files)  
-✅ Added **new math/ package** for mathematical problems  
-✅ Added **_sandbox/** for utility files  
-✅ **ZERO files deleted** - all preserved
-
----
-
-## 🗂️ NEW FOLDER STRUCTURE
-
-### **ARRAYS** (`src/arrays/`)
-```
-arrays/
-├── basics/              [Fundamentals: PlusOne, RichestCustomerWealth, etc.]
-├── rotation/            [RotateArray, NextPermutation, CircularArrayLoop]
-├── prefix/              [RunningSum, FindPivotIndex, TrappingRainWater]
-├── greedy/              [BestTimeToBuyAndSellStock, MajorityElement]
-├── matrix/              [SpiralMatrix, SpecialPositions, SearchRotated]
-└── advanced/            [PascalsTriangle, ContainsDuplicate, etc.]
-```
-**Sample Files Moved:**
-- `RotateArray.java` → `arrays/rotation/`
-- `RotateFunction.java` → `arrays/rotation/`
-- `FindPivotIndex.java` → `arrays/prefix/`
-- `TrappingRainWater.java` → `arrays/prefix/`
-- `BestTimeToBuyAndSellStock.java` → `arrays/greedy/`
-- `MajorityElement.java` → `arrays/greedy/`
-- `SpiralMatrix.java` → `arrays/matrix/`
-
----
-
-### **BINARY SEARCH** (`src/binarysearch/`)
-```
-binarysearch/
-├── basics/              [BinarySearch, SearchInsert, SqrtX]
-├── rotated/             [SearchRotatedSortedArray, FindMinRotated]
-└── advanced/            [FirstAndLastPosition, FindKClosestElements]
-```
-
----
-
-### **DYNAMIC PROGRAMMING** (`src/dp/`)
-```
-dp/
-├── linear/              [ClimbingStairs, HouseRobber, Tribonacci]
-├── knapsack/            [Knapsack01, CoinChange, PartitionEqual]
-├── subsequence/         [LongestCommonSubsequence, LongestCommonSubstring]
-├── grid/                [MaximumPathScore, MultiStageGraph]
-├── memoization/         [Fibonacci, TopDownSum, BottomUpSum]
-└── optimization/        [FindAllPossibleStableArrays]
-```
-**Sample Files Moved:**
-- `ClimbingStairsDpArray.java` → `dp/linear/`
-- `HouseRobberArray.java` → `dp/linear/`
-- `Knapsack01.java` → `dp/knapsack/`
-- `CoinChange.java` → `dp/knapsack/`
-- `LongestCommonSubsequence.java` → `dp/subsequence/`
-- `FibDP.java` → `dp/memoization/`
-- **Renamed:** `BottonUpSum.java` → `BottomUpSum.java` (typo fix)
-
----
-
-### **GRAPH** (`src/graph/`)
-```
-graph/
-├── traversal/           [DFS, BFS, FloodFill, MaxAreaOfIsland]
-├── shortestpath/        [Dijkstra, BellmanFord]
-├── mst/                 [Kruskal, Prim's Algorithm]
-├── unionfind/           [DisjointSetUnion, RedundantConnection]
-├── topological/         [TopologicalSorting, CourseSchedule]
-├── cycles/              [CycleDetection, DetectCycleIn2DGrid]
-└── advanced/            [CloneGraph, Trie, WordSearchII]
-```
-**Sample Files Moved:**
-- `DFSTraversalInGraph.java` → `graph/traversal/`
-- `FloodFill.java` → `graph/traversal/`
-- `DijkstraAlgorithm.java` → `graph/shortestpath/`
-- `KruskalAlgorithm.java` → `graph/mst/`
-- `DisjointSetUnion.java` → `graph/unionfind/`
-- `CourseSchedule.java` → `graph/topological/`
-- `CycleDetectionDirectedGraph.java` → `graph/cycles/`
-
----
-
-### **STRINGS** (`src/strings/`)
-```
-strings/
-├── basic/               [ReverseString, AddBinary, AddStrings]
-├── pattern/             [Palindrome, Anagram, IsomorphicStrings]
-├── advanced/            [LongestSubstringWithoutRepeating, MinChanges]
-└── encoding/            [FindIndexOfFirstOccurrence]
-```
-**Sample Files Moved:**
-- Root: `FirstOccuranceInAString.java` → `strings/advanced/FirstOccurrenceInAString.java` (typo fixed!)
-- Root: `PartitionDeciBinary.java` → `strings/advanced/PartitioningIntoMinDeciBinaryNumbers.java`
-
----
-
-### **LINKED LIST** (`src/linkedlist/`)
-```
-linkedlist/
-├── basic/               [ListNode, SinglyLinkedList, MyLinkedList]
-├── traversal/           [ReverseLinkedList, MiddleOfLinkedList]
-├── operations/          [AddTwoNumbers, MergeTwoSortedLists, RemoveNthNode]
-├── cycles/              [LinkedListCycle, LinkedListCycleII]
-└── advanced/            [PalindromeLinkedList, Intersection, SplitCircular]
-```
-
----
-
-### **TREE** (`src/tree/`)
-```
-tree/
-├── traversal/           [Inorder, Preorder, Postorder, LevelOrder]
-├── basic/               [MaxDepth, InvertBinaryTree, SameTree]
-└── advanced/            [Future: BST, Segment Tree, etc.]
-```
-
----
-
-### **MATH** (`src/math/`) - ✨ NEW PACKAGE
-```
-math/
-└── UglyNumber.java      [Mathematical problem moved from root]
-```
-
----
-
-### **SANDBOX** (`src/_sandbox/`) - ✨ NEW PACKAGE (Utility Files)
-```
-_sandbox/
-├── Main.java            [Generic test file from root]
-├── Solution.java        [Generic solution template from binarysearch]
-└── [Other generic/utility files]
-```
-
----
-
-## 📊 FILE MOVEMENT SUMMARY
-
-### **Root Directory Cleanup (8 files moved)**
-| File | Original Location | New Location | Reason |
-|------|------------------|--------------|--------|
-| `RotateArray.java` | `/src/` | `arrays/rotation/` | Duplicate - correct categorization |
-| `MajorityElement.java` | `/src/` | `arrays/greedy/` | Duplicate - correct categorization |
-| `MaxProfit.java` | `/src/` | `arrays/greedy/` | Misplaced array problem |
-| `FirstOccuranceInAString.java` | `/src/` | `strings/advanced/FirstOccurrenceInAString.java` | Misplaced string problem + typo fix |
-| `PartitionDeciBinary.java` | `/src/` | `strings/advanced/` | Misplaced string problem |
-| `UglyNumber.java` | `/src/` | `math/` | New math package |
-| `Main.java` | `/src/` | `_sandbox/` | Generic utility file |
-| `Solution.java` | `/src/` | `_sandbox/` | Generic template file |
-
-### **Typo Fixes**
-| Old Name | New Name | Location |
-|----------|----------|----------|
-| `FirstOccuranceInAString.java` | `FirstOccurrenceInAString.java` | `strings/advanced/` |
-| `BottonUpSum.java` | `BottomUpSum.java` | `dp/memoization/` |
-
-### **Major Reorganizations**
-
-**Arrays (5 subcategories):** Moved 15+ files  
-**DP (6 subcategories):** Moved 24 files  
-**Graph (7 subcategories):** Moved 30+ files  
-**Binary Search (3 subcategories):** Moved 11 files  
-**Strings (4 subcategories):** Moved 22 files  
-**Linked List (5 subcategories):** Moved 16 files  
-**Tree (3 subcategories):** Moved 10 files
-
----
-
-## ✨ BENEFITS OF NEW STRUCTURE
-
-### 1. **Pattern-Based Learning**
-Instead of dumping all array problems together, you now have:
-- `rotation/` → Learn rotation patterns
-- `prefix/` → Learn prefix sum techniques
-- `greedy/` → Learn greedy strategies
-- `matrix/` → Learn 2D array manipulation
-
-### 2. **Interview Preparation**
-Organized by **algorithm type**, not just topic:
-- **Graph Traversal:** BFS, DFS problems grouped
-- **Shortest Path:** Dijkstra, Bellman-Ford together
-- **MST:** Kruskal, Prim's together
-- **DP Patterns:** Knapsack, Subsequence, Linear patterns separated
-
-### 3. **Scalability**
-Easy to add new problems:
-```
-Want to add a new rotation array problem?
-→ arrays/rotation/
-
-New MST algorithm?
-→ graph/mst/
-
-New DP subsequence problem?
-→ dp/subsequence/
-```
-
-### 4. **Interview Mock Questions**
-When preparing for interviews, you can focus on:
-- "Interview question on array rotation" → `arrays/rotation/`
-- "Shortest path problem" → `graph/shortestpath/`
-- "2D DP grid problem" → `dp/grid/`
-
-### 5. **FAANG-Level Organization**
-This structure mirrors how senior engineers at FAANG companies organize their own preparation materials.
-
----
-
-## 🔍 WHAT WAS PRESERVED
-
-✅ **ALL FILES KEPT** - Zero deletions  
-✅ **arrays101/** - Intact (beginner track)  
-✅ **dailychallenges/** - Intact  
-✅ **patterns/** - Intact  
-✅ **Other packages** - heap/, stack/, queue/, hashing/, set/, slidingwindow/, sortalgorithms/, recursion/, map/, twopointer/ remain largely unchanged
-
----
-
-## 🚀 NEXT STEPS (OPTIONAL)
-
-### 1. Update Java Package Declarations (Optional)
-If using IDEs with proper package structure, update:
-```java
-// Old
-package arrays;
-
-// New
-package arrays.rotation;
-package arrays.prefix;
-package dp.linear;
-package graph.traversal;
-```
-
-### 2. Create Index Files (Optional)
-Create `INDEX.md` in each subcategory:
-```markdown
-# Rotation Patterns
-- RotateArray.java (Medium)
-- NextPermutation.java (Medium)
-- CircularArrayLoop.java (Hard)
-```
-
-### 3. Add README per Subcategory (Optional)
-Explain the pattern and techniques used:
-```
-# Prefix Sum Pattern
-## Key Idea
-Build a running sum array to answer range sum queries in O(1)
-
-## Problems
-- FindPivotIndex (easy)
-- TrappingRainWater (hard)
-```
-
----
-
-## 📈 REPOSITORY QUALITY METRICS
-
-| Metric | Before | After |
-|--------|--------|-------|
-| Root folder files | 8 | 0 |
-| Main categories | 21 | 21 |
-| Subcategories | 0 | 40+ |
-| Pattern clarity | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
-| Interview readiness | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
-| Scalability | ⭐⭐ | ⭐⭐⭐⭐⭐ |
-
----
-
-## ✅ VERIFICATION CHECKLIST
-
-- [x] Root directory cleaned (8 files moved)
-- [x] Arrays reorganized into 6 subcategories
-- [x] DP reorganized into 6 subcategories  
-- [x] Graph reorganized into 7 subcategories
-- [x] Strings reorganized into 4 subcategories
-- [x] Binary Search reorganized into 3 subcategories
-- [x] Linked List reorganized into 5 subcategories
-- [x] Tree reorganized into 3 subcategories
-- [x] Math package created
-- [x] Sandbox package created for utilities
-- [x] Typos fixed (Occurance → Occurrence, Botton → Bottom)
-- [x] No files deleted - all preserved
-- [x] Package structure validated
-
----
-
-## 📝 NOTES
-
-1. **Duplicates Preserved**: Files like `RotateArray.java` exist in both root and `arrays/`. Both versions moved to `arrays/rotation/` - no deletion. If you want to consolidate later, you can manually review duplicates.
-
-2. **Package Names**: Java package declarations should ideally be updated to match new folder structure (optional but recommended).
-
-3. **Backward Compatibility**: If you have existing imports from the old structure, they'll need updating.
-
-4. **Code Compilation**: Project should compile fine after this organization. No code was changed, only file locations.
-
----
-
-## 🎓 RECOMMENDED LEARNING PATH
-
-Now that your repo is organized, you can study more efficiently:
-
-1. **Start with Fundamentals:**
-   - `arrays/basics/` → `arrays/rotation/` → `arrays/prefix/`
-   
-2. **Move to Patterns:**
-   - `arrays/greedy/` → `binarysearch/basics/` → `graph/traversal/`
-   
-3. **Advanced Topics:**
-   - `dp/linear/` → `dp/knapsack/` → `graph/shortestpath/`
-   
-4. **Interview Preparation:**
-   - Mix problems from different categories
-   - Focus on pattern recognition across categories
-
----
-
-**Congratulations! Your repository is now organized like a senior engineer's preparation material. 🎉**
+# Package migration
+
+[Home](README.md) · [Current source directory](FOLDER_STRUCTURE_TREE.md)
+
+The December 2026 refactor moved 123 Java files and updated 159 more in place. The source count stayed at 487. The move table shows former paths as plain text and links only to current locations.
+
+For example, **#3072** uses a Fenwick tree to count previous values by rank. **#3882** carries reachable XOR values from neighboring cells, so it belongs with grid DP. **#2685** merges components with disjoint sets. These choices follow the implementation even when a problem admits several approaches.
+
+After pulling the branch, rebuild into a fresh output directory. Update any saved IDE run configurations that still use the previous package names. For the complete declaration changes, see the [refactor commit](https://github.com/mhnuk2007/leetcodepractice/commit/0296af23e3130c8491a86b9ae5d3c723ad285398).
+
+## Moved files
+
+| Previous path | Current path |
+| --- | --- |
+| `src/_sandbox/Solution.java` | [src/strings/arithmetic/MultiplyStrings.java](src/strings/arithmetic/MultiplyStrings.java) |
+| `src/arrays/advanced/DistributeElementsIntoTwoArraysI.java` | [src/arrays/basics/DistributeElementsIntoTwoArraysI.java](src/arrays/basics/DistributeElementsIntoTwoArraysI.java) |
+| `src/arrays/advanced/DistributeElementsIntoTwoArraysII.java` | [src/fenwicktree/DistributeElementsIntoTwoArraysII.java](src/fenwicktree/DistributeElementsIntoTwoArraysII.java) |
+| `src/arrays/advanced/FindTargetIndicesAfterSortingArray.java` | [src/arrays/basics/FindTargetIndicesAfterSortingArray.java](src/arrays/basics/FindTargetIndicesAfterSortingArray.java) |
+| `src/arrays/advanced/HowManyNumbersAreSmallerThanTheCurrentNumber.java` | [src/arrays/prefix/HowManyNumbersAreSmallerThanTheCurrentNumber.java](src/arrays/prefix/HowManyNumbersAreSmallerThanTheCurrentNumber.java) |
+| `src/arrays/advanced/MakeLexicographicallySmallestArrayBySwappingElements.java` | [src/arrays/sorting/MakeLexicographicallySmallestArrayBySwappingElements.java](src/arrays/sorting/MakeLexicographicallySmallestArrayBySwappingElements.java) |
+| `src/arrays/advanced/MinimumAdjacentSwapsToPartitionArray.java` | [src/arrays/counting/MinimumAdjacentSwapsToPartitionArray.java](src/arrays/counting/MinimumAdjacentSwapsToPartitionArray.java) |
+| `src/arrays/advanced/MinimumOperationsToSortAPermutation.java` | [src/arrays/rotation/MinimumOperationsToSortAPermutation.java](src/arrays/rotation/MinimumOperationsToSortAPermutation.java) |
+| `src/arrays/advanced/MinimumSwapsToSortByDigitSum.java` | [src/arrays/sorting/MinimumSwapsToSortByDigitSum.java](src/arrays/sorting/MinimumSwapsToSortByDigitSum.java) |
+| `src/arrays/advanced/ThreeSumClosest.java` | [src/twopointer/ThreeSumClosest.java](src/twopointer/ThreeSumClosest.java) |
+| `src/arrays/basics/ConstructUniformParityArrayI.java` | [src/math/ConstructUniformParityArrayI.java](src/math/ConstructUniformParityArrayI.java) |
+| `src/arrays/basics/ConstructUniformParityArrayII.java` | [src/math/ConstructUniformParityArrayII.java](src/math/ConstructUniformParityArrayII.java) |
+| `src/arrays/basics/FindMissingElements.java` | [src/hashing/FindMissingElements.java](src/hashing/FindMissingElements.java) |
+| `src/arrays/basics/RankTransformOfAnArray.java` | [src/arrays/sorting/RankTransformOfAnArray.java](src/arrays/sorting/RankTransformOfAnArray.java) |
+| `src/arrays/basics/SequentialDigits.java` | [src/queue/SequentialDigits.java](src/queue/SequentialDigits.java) |
+| `src/arrays/basics/SetMismatch.java` | [src/arrays/sorting/SetMismatch.java](src/arrays/sorting/SetMismatch.java) |
+| `src/arrays/basics/SmallestIndexWithDigitSumEqualToIndex.java` | [src/math/digits/SmallestIndexWithDigitSumEqualToIndex.java](src/math/digits/SmallestIndexWithDigitSumEqualToIndex.java) |
+| `src/arrays/basics/SmallestMissingIntegerGreaterThanSequentialPrefixSum.java` | [src/arrays/counting/SmallestMissingIntegerGreaterThanSequentialPrefixSum.java](src/arrays/counting/SmallestMissingIntegerGreaterThanSequentialPrefixSum.java) |
+| `src/arrays/basics/SmallestStableIndexI.java` | [src/arrays/prefix/SmallestStableIndexI.java](src/arrays/prefix/SmallestStableIndexI.java) |
+| `src/arrays/basics/SmallestStableIndexII.java` | [src/arrays/prefix/SmallestStableIndexII.java](src/arrays/prefix/SmallestStableIndexII.java) |
+| `src/arrays/basics/SortArrayByParity.java` | [src/twopointer/SortArrayByParity.java](src/twopointer/SortArrayByParity.java) |
+| `src/arrays/greedy/CinemaSeatAllocation.java` | [src/bitmanipulation/CinemaSeatAllocation.java](src/bitmanipulation/CinemaSeatAllocation.java) |
+| `src/arrays/greedy/MaximumProductOfThreeNumbers.java` | [src/arrays/basics/MaximumProductOfThreeNumbers.java](src/arrays/basics/MaximumProductOfThreeNumbers.java) |
+| `src/arrays/greedy/MaximumProductOfTwoElementsInAnArray.java` | [src/arrays/basics/MaximumProductOfTwoElementsInAnArray.java](src/arrays/basics/MaximumProductOfTwoElementsInAnArray.java) |
+| `src/arrays/greedy/MergeIntervals.java` | [src/interval/MergeIntervals.java](src/interval/MergeIntervals.java) |
+| `src/arrays/greedy/MinimumNumberOfPushesToTypeWordI.java` | [src/strings/greedy/MinimumNumberOfPushesToTypeWordI.java](src/strings/greedy/MinimumNumberOfPushesToTypeWordI.java) |
+| `src/arrays/greedy/MinimumNumberOfPushesToTypeWordII.java` | [src/strings/greedy/MinimumNumberOfPushesToTypeWordII.java](src/strings/greedy/MinimumNumberOfPushesToTypeWordII.java) |
+| `src/arrays/matrix/SearchInRotatedSortedArray.java` | [src/binarysearch/rotated/SearchInRotatedSortedArray.java](src/binarysearch/rotated/SearchInRotatedSortedArray.java) |
+| `src/arrays/prefix/ConcatenateNonZeroDigitsAndMultiplyBySumI.java` | [src/math/digits/ConcatenateNonZeroDigitsAndMultiplyBySumI.java](src/math/digits/ConcatenateNonZeroDigitsAndMultiplyBySumI.java) |
+| `src/arrays/prefix/TrappingRainWater.java` | [src/arrays/advanced/TrappingRainWater.java](src/arrays/advanced/TrappingRainWater.java) |
+| `src/binarysearch/GuessNumber.java` | [src/binarysearch/basics/GuessNumber.java](src/binarysearch/basics/GuessNumber.java) |
+| `src/binarysearch/advanced/KokoEatingBananas.java` | [src/binarysearch/answer/KokoEatingBananas.java](src/binarysearch/answer/KokoEatingBananas.java) |
+| `src/binarysearch/advanced/KthSmallestAmountWithSingleDenominationCombination.java` | [src/binarysearch/answer/KthSmallestAmountWithSingleDenominationCombination.java](src/binarysearch/answer/KthSmallestAmountWithSingleDenominationCombination.java) |
+| `src/binarysearch/advanced/MinimumNumberOfSecondsToMakeMountainHeightZero.java` | [src/binarysearch/answer/MinimumNumberOfSecondsToMakeMountainHeightZero.java](src/binarysearch/answer/MinimumNumberOfSecondsToMakeMountainHeightZero.java) |
+| `src/binarysearch/rotated/FindPeakElement.java` | [src/binarysearch/advanced/FindPeakElement.java](src/binarysearch/advanced/FindPeakElement.java) |
+| `src/dailychallenges/CheckOneSegment.java` | [src/strings/basic/CheckOneSegment.java](src/strings/basic/CheckOneSegment.java) |
+| `src/dailychallenges/ComplementBase10Integer.java` | [src/bitmanipulation/ComplementBase10Integer.java](src/bitmanipulation/ComplementBase10Integer.java) |
+| `src/dailychallenges/FindKthBit.java` | [src/recursion/FindKthBit.java](src/recursion/FindKthBit.java) |
+| `src/dailychallenges/FindUniqueBinaryString.java` | [src/strings/advanced/FindUniqueBinaryString.java](src/strings/advanced/FindUniqueBinaryString.java) |
+| `src/dailychallenges/MaximizeActiveSectionsWithTradeI.java` | [src/arrays/greedy/MaximizeActiveSectionsWithTradeI.java](src/arrays/greedy/MaximizeActiveSectionsWithTradeI.java) |
+| `src/dailychallenges/MaximizeActiveSectionsWithTradeII.java` | [src/segmenttree/MaximizeActiveSectionsWithTradeII.java](src/segmenttree/MaximizeActiveSectionsWithTradeII.java) |
+| `src/dailychallenges/MinFlips.java` | [src/slidingwindow/MinFlips.java](src/slidingwindow/MinFlips.java) |
+| `src/dailychallenges/MinimumSwaps.java` | [src/arrays/greedy/MinimumSwaps.java](src/arrays/greedy/MinimumSwaps.java) |
+| `src/dp/grid/MultiStageGraph.java` | [src/graph/shortestpath/MultiStageGraph.java](src/graph/shortestpath/MultiStageGraph.java) |
+| `src/dp/memoization/BottomUpSum.java` | [src/dp/linear/BottomUpSum.java](src/dp/linear/BottomUpSum.java) |
+| `src/dp/memoization/PredictTheWinner.java` | [src/dp/games/PredictTheWinner.java](src/dp/games/PredictTheWinner.java) |
+| `src/dp/memoization/StoneGameI.java` | [src/dp/games/StoneGameI.java](src/dp/games/StoneGameI.java) |
+| `src/dp/memoization/StoneGameII.java` | [src/dp/games/StoneGameII.java](src/dp/games/StoneGameII.java) |
+| `src/dp/memoization/StoneGameIII.java` | [src/dp/games/StoneGameIII.java](src/dp/games/StoneGameIII.java) |
+| `src/dp/memoization/StoneGameIV.java` | [src/dp/games/StoneGameIV.java](src/dp/games/StoneGameIV.java) |
+| `src/dp/memoization/StoneGameIX.java` | [src/math/gametheory/StoneGameIX.java](src/math/gametheory/StoneGameIX.java) |
+| `src/dp/memoization/StoneGameV.java` | [src/dp/games/StoneGameV.java](src/dp/games/StoneGameV.java) |
+| `src/dp/memoization/StoneGameVIII.java` | [src/dp/games/StoneGameVIII.java](src/dp/games/StoneGameVIII.java) |
+| `src/dp/memoization/SumGame.java` | [src/math/gametheory/SumGame.java](src/math/gametheory/SumGame.java) |
+| `src/dp/optimization/BestTimeToBuyAndSellStockIII.java` | [src/dp/linear/BestTimeToBuyAndSellStockIII.java](src/dp/linear/BestTimeToBuyAndSellStockIII.java) |
+| `src/dp/optimization/FindTwoNonOverlappingSubArraysEachWithTargetSum.java` | [src/slidingwindow/FindTwoNonOverlappingSubArraysEachWithTargetSum.java](src/slidingwindow/FindTwoNonOverlappingSubArraysEachWithTargetSum.java) |
+| `src/dp/optimization/MaximumNumberOfNonOverlappingPalindromeSubstrings.java` | [src/dp/palindrome/MaximumNumberOfNonOverlappingPalindromeSubstrings.java](src/dp/palindrome/MaximumNumberOfNonOverlappingPalindromeSubstrings.java) |
+| `src/dp/optimization/MaximumScoreOfNonOverlappingIntervals.java` | [src/dp/interval/MaximumScoreOfNonOverlappingIntervals.java](src/dp/interval/MaximumScoreOfNonOverlappingIntervals.java) |
+| `src/dp/optimization/MaximumValueOfAnAlternatingSequence.java` | [src/math/MaximumValueOfAnAlternatingSequence.java](src/math/MaximumValueOfAnAlternatingSequence.java) |
+| `src/dp/optimization/NumberOfSetsOfKNonOverlappingLineSegments.java` | [src/dp/interval/NumberOfSetsOfKNonOverlappingLineSegments.java](src/dp/interval/NumberOfSetsOfKNonOverlappingLineSegments.java) |
+| `src/dp/optimization/NumberOfWaysToReorderArrayToGetSameBST.java` | [src/math/combinatorics/NumberOfWaysToReorderArrayToGetSameBST.java](src/math/combinatorics/NumberOfWaysToReorderArrayToGetSameBST.java) |
+| `src/dp/subsequence/LongestSubsequenceWithNonZeroBitwiseXOR.java` | [src/bitmanipulation/LongestSubsequenceWithNonZeroBitwiseXOR.java](src/bitmanipulation/LongestSubsequenceWithNonZeroBitwiseXOR.java) |
+| `src/graph/advanced/Trie.java` | [src/trie/Trie.java](src/trie/Trie.java) |
+| `src/graph/advanced/WordSearchII.java` | [src/trie/WordSearchII.java](src/trie/WordSearchII.java) |
+| `src/graph/shortestpath/MinimumXORPathInAGrid.java` | [src/dp/grid/MinimumXORPathInAGrid.java](src/dp/grid/MinimumXORPathInAGrid.java) |
+| `src/graph/traversal/CheckDuplicatesBruteForce.java` | [src/arrays/basics/CheckDuplicatesBruteForce.java](src/arrays/basics/CheckDuplicatesBruteForce.java) |
+| `src/graph/traversal/CountTheNumberOfCompleteComponents.java` | [src/graph/unionfind/CountTheNumberOfCompleteComponents.java](src/graph/unionfind/CountTheNumberOfCompleteComponents.java) |
+| `src/graph/traversal/WeightedSumOfATree.java` | [src/tree/traversal/WeightedSumOfATree.java](src/tree/traversal/WeightedSumOfATree.java) |
+| `src/graph/unionfind/MinimumScoreOfAPathBetweenTwoCities.java` | [src/graph/traversal/MinimumScoreOfAPathBetweenTwoCities.java](src/graph/traversal/MinimumScoreOfAPathBetweenTwoCities.java) |
+| `src/graph/unionfind/NumberOfProvinces.java` | [src/graph/traversal/NumberOfProvinces.java](src/graph/traversal/NumberOfProvinces.java) |
+| `src/graph/unionfind/PathExistenceQueries.java` | [src/graph/traversal/PathExistenceQueries.java](src/graph/traversal/PathExistenceQueries.java) |
+| `src/hashing/SubarraysDistinctElementSumOfSquaresI.java` | [src/arrays/counting/SubarraysDistinctElementSumOfSquaresI.java](src/arrays/counting/SubarraysDistinctElementSumOfSquaresI.java) |
+| `src/linkedlist/basic/ListNode.java` | [src/linkedlist/ListNode.java](src/linkedlist/ListNode.java) |
+| `src/linkedlist/operations/DesignLinkedList.java` | [src/linkedlist/basic/DesignLinkedList.java](src/linkedlist/basic/DesignLinkedList.java) |
+| `src/math/CheckDivisibilityByDigitSumAndProduct.java` | [src/math/digits/CheckDivisibilityByDigitSumAndProduct.java](src/math/digits/CheckDivisibilityByDigitSumAndProduct.java) |
+| `src/math/CircleAndRectangleOverlapping.java` | [src/math/geometry/CircleAndRectangleOverlapping.java](src/math/geometry/CircleAndRectangleOverlapping.java) |
+| `src/math/CountCommasInRange.java` | [src/math/digits/CountCommasInRange.java](src/math/digits/CountCommasInRange.java) |
+| `src/math/CountCommasInRangeII.java` | [src/math/digits/CountCommasInRangeII.java](src/math/digits/CountCommasInRangeII.java) |
+| `src/math/CountDaysSpentTogether.java` | [src/interval/CountDaysSpentTogether.java](src/interval/CountDaysSpentTogether.java) |
+| `src/math/MaximumProductOfTwoDigits.java` | [src/math/digits/MaximumProductOfTwoDigits.java](src/math/digits/MaximumProductOfTwoDigits.java) |
+| `src/math/NumberOfStepsToReduceANumberToZero.java` | [src/recursion/NumberOfStepsToReduceANumberToZero.java](src/recursion/NumberOfStepsToReduceANumberToZero.java) |
+| `src/math/RectangleOverlap.java` | [src/math/geometry/RectangleOverlap.java](src/math/geometry/RectangleOverlap.java) |
+| `src/recursion/CombinationSum.java` | [src/recursion/backtracking/CombinationSum.java](src/recursion/backtracking/CombinationSum.java) |
+| `src/recursion/Combinations.java` | [src/recursion/backtracking/Combinations.java](src/recursion/backtracking/Combinations.java) |
+| `src/recursion/GenerateParenthesis.java` | [src/recursion/backtracking/GenerateParenthesis.java](src/recursion/backtracking/GenerateParenthesis.java) |
+| `src/recursion/LetterCombinations.java` | [src/recursion/backtracking/LetterCombinations.java](src/recursion/backtracking/LetterCombinations.java) |
+| `src/recursion/NQueens.java` | [src/recursion/backtracking/NQueens.java](src/recursion/backtracking/NQueens.java) |
+| `src/recursion/NQueensII.java` | [src/recursion/backtracking/NQueensII.java](src/recursion/backtracking/NQueensII.java) |
+| `src/recursion/PalindromePartitioning.java` | [src/recursion/backtracking/PalindromePartitioning.java](src/recursion/backtracking/PalindromePartitioning.java) |
+| `src/recursion/Permutations.java` | [src/recursion/backtracking/Permutations.java](src/recursion/backtracking/Permutations.java) |
+| `src/recursion/QuickSort.java` | [src/sortalgorithms/QuickSort.java](src/sortalgorithms/QuickSort.java) |
+| `src/recursion/RemoveInvalidParentheses.java` | [src/recursion/backtracking/RemoveInvalidParentheses.java](src/recursion/backtracking/RemoveInvalidParentheses.java) |
+| `src/recursion/StringPermutations.java` | [src/recursion/backtracking/StringPermutations.java](src/recursion/backtracking/StringPermutations.java) |
+| `src/recursion/Subsets.java` | [src/recursion/backtracking/Subsets.java](src/recursion/backtracking/Subsets.java) |
+| `src/recursion/SubsetsII.java` | [src/recursion/backtracking/SubsetsII.java](src/recursion/backtracking/SubsetsII.java) |
+| `src/recursion/SudokuSolver.java` | [src/recursion/backtracking/SudokuSolver.java](src/recursion/backtracking/SudokuSolver.java) |
+| `src/recursion/SudokuSolver2.java` | [src/recursion/backtracking/SudokuSolver2.java](src/recursion/backtracking/SudokuSolver2.java) |
+| `src/recursion/WordSearch.java` | [src/recursion/backtracking/WordSearch.java](src/recursion/backtracking/WordSearch.java) |
+| `src/set/SingleNumber.java` | [src/bitmanipulation/SingleNumber.java](src/bitmanipulation/SingleNumber.java) |
+| `src/slidingwindow/PeakIndexInMountainArray.java` | [src/binarysearch/advanced/PeakIndexInMountainArray.java](src/binarysearch/advanced/PeakIndexInMountainArray.java) |
+| `src/sortalgorithms/PatternsViaRecursion.java` | [src/patterns/PatternsViaRecursion.java](src/patterns/PatternsViaRecursion.java) |
+| `src/stack/MaximumNestingDepthOfTheParentheses.java` | [src/strings/parentheses/MaximumNestingDepthOfTheParentheses.java](src/strings/parentheses/MaximumNestingDepthOfTheParentheses.java) |
+| `src/stack/MaximumNestingDepthOfTwoValidParenthesesStrings.java` | [src/strings/parentheses/MaximumNestingDepthOfTwoValidParenthesesStrings.java](src/strings/parentheses/MaximumNestingDepthOfTwoValidParenthesesStrings.java) |
+| `src/stack/MinimumAddToMakeParenthesesValid.java` | [src/strings/parentheses/MinimumAddToMakeParenthesesValid.java](src/strings/parentheses/MinimumAddToMakeParenthesesValid.java) |
+| `src/stack/MinimumInsertionsToBalanceAParenthesesString.java` | [src/strings/parentheses/MinimumInsertionsToBalanceAParenthesesString.java](src/strings/parentheses/MinimumInsertionsToBalanceAParenthesesString.java) |
+| `src/stack/RemoveOutermostParentheses.java` | [src/strings/parentheses/RemoveOutermostParentheses.java](src/strings/parentheses/RemoveOutermostParentheses.java) |
+| `src/stack/ScoreOfParentheses.java` | [src/strings/parentheses/ScoreOfParentheses.java](src/strings/parentheses/ScoreOfParentheses.java) |
+| `src/stack/SmallestSubsequenceOfDistinctCharacters.java` | [src/stack/monotonic/SmallestSubsequenceOfDistinctCharacters.java](src/stack/monotonic/SmallestSubsequenceOfDistinctCharacters.java) |
+| `src/stack/ValidParenthesisString.java` | [src/strings/parentheses/ValidParenthesisString.java](src/strings/parentheses/ValidParenthesisString.java) |
+| `src/strings/advanced/BraceExpansionII.java` | [src/strings/parsing/BraceExpansionII.java](src/strings/parsing/BraceExpansionII.java) |
+| `src/strings/advanced/LexicographicallySmallestPalindromicPermutationGreaterThanTarget.java` | [src/strings/greedy/LexicographicallySmallestPalindromicPermutationGreaterThanTarget.java](src/strings/greedy/LexicographicallySmallestPalindromicPermutationGreaterThanTarget.java) |
+| `src/strings/advanced/LexicographicallySmallestPermutationGreaterThanTarget.java` | [src/strings/greedy/LexicographicallySmallestPermutationGreaterThanTarget.java](src/strings/greedy/LexicographicallySmallestPermutationGreaterThanTarget.java) |
+| `src/strings/advanced/LongestPalindromicSubstring.java` | [src/dp/palindrome/LongestPalindromicSubstring.java](src/dp/palindrome/LongestPalindromicSubstring.java) |
+| `src/strings/advanced/MinCostToConvertStringI.java` | [src/graph/shortestpath/MinCostToConvertStringI.java](src/graph/shortestpath/MinCostToConvertStringI.java) |
+| `src/strings/advanced/MinimumNumberOfStringGroupsThroughTransformations.java` | [src/hashing/MinimumNumberOfStringGroupsThroughTransformations.java](src/hashing/MinimumNumberOfStringGroupsThroughTransformations.java) |
+| `src/strings/advanced/PalindromicSubstrings.java` | [src/dp/palindrome/PalindromicSubstrings.java](src/dp/palindrome/PalindromicSubstrings.java) |
+| `src/strings/advanced/RearrangeStringToAvoidCharacterPair.java` | [src/strings/greedy/RearrangeStringToAvoidCharacterPair.java](src/strings/greedy/RearrangeStringToAvoidCharacterPair.java) |
+| `src/strings/advanced/TransformBinaryStringUsingSubsequenceSort.java` | [src/strings/prefix/TransformBinaryStringUsingSubsequenceSort.java](src/strings/prefix/TransformBinaryStringUsingSubsequenceSort.java) |
+| `src/strings/basic/BinaryGap.java` | [src/bitmanipulation/BinaryGap.java](src/bitmanipulation/BinaryGap.java) |
+| `src/strings/basic/RansomNote.java` | [src/strings/frequency/RansomNote.java](src/strings/frequency/RansomNote.java) |
+| `src/strings/basic/SmallestPalindromicRearrangementI.java` | [src/strings/greedy/SmallestPalindromicRearrangementI.java](src/strings/greedy/SmallestPalindromicRearrangementI.java) |
+| `src/strings/basic/SmallestPalindromicRearrangementII.java` | [src/strings/greedy/SmallestPalindromicRearrangementII.java](src/strings/greedy/SmallestPalindromicRearrangementII.java) |
+| `src/twopointer/TwoSum.java` | [src/hashing/TwoSum.java](src/hashing/TwoSum.java) |

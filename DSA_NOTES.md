@@ -1,37 +1,39 @@
 # 📘 Data Structures & Algorithms Notes — Java
 
-**Author:** Mohan Lal | **GitHub:** [mhnuk2007](https://github.com/mhnuk2007) | **LeetCode:** [mhnuk2007](https://leetcode.com/mhnuk2007)
+**Author:** Mohan Lal | **GitHub:** [mhnuk2007](https://github.com/mhnuk2007) | **LeetCode:** [mhnuk2007](https://leetcode.com/u/mhnuk2007/)
 
 > Comprehensive reference for core DSA patterns, templates, and techniques used in solving LeetCode problems in Java.
-> ✨ Updated July 2026: this repository now contains 331 Java files under src, with verified solutions such as CountSmallerAfterSelf in [src/sortalgorithms/CountSmallerAfterSelf.java](src/sortalgorithms/CountSmallerAfterSelf.java) and CountInversions in [src/arrays/advanced/CountInversions.java](src/arrays/advanced/CountInversions.java).
+> [Browse 487 Java files](FOLDER_STRUCTURE_TREE.md) · [Examples by task](QUICK_REFERENCE.md) · [Home](README.md)
 
 ---
 
-## 📑 Table of Contents
+## Table of contents
 
 | # | Pattern | Complexity |
 |---|---------|------------|
-| 1 | [Two Pointers](#1️⃣-two-pointers) | O(n) / O(1) |
-| 2 | [Sliding Window](#2️⃣-sliding-window) | O(n) / O(k) |
-| 3 | [Fast & Slow Pointers](#3️⃣-fast--slow-pointers-floyds-cycle-detection) | O(n) / O(1) |
-| 4 | [Prefix Sum](#4️⃣-prefix-sum) | O(n) / O(n) |
-| 5 | [Hashing](#5️⃣-hashing-hashmap--hashset) | O(n) / O(n) |
-| 6 | [Monotonic Stack](#6️⃣-monotonic-stack) | O(n) / O(n) |
-| 7 | [Binary Search](#7️⃣-binary-search) | O(log n) / O(1) |
-| 8 | [DFS](#8️⃣-depth-first-search-dfs) | O(V+E) / O(V) |
-| 9 | [BFS](#9️⃣-breadth-first-search-bfs) | O(V+E) / O(V) |
-| 10 | [Heap / Priority Queue](#🔟-heap--priority-queue) | O(n log k) / O(k) |
-| 11 | [Backtracking](#1️⃣1️⃣-backtracking) | O(2^n) / O(n) |
-| 12 | [Union Find](#1️⃣2️⃣-union-find-disjoint-set-union) | O(α(n)) / O(n) |
-| 13 | [Dynamic Programming](#1️⃣3️⃣-dynamic-programming-dp) | O(n²) / O(n²) |
-| 14 | [Bit Manipulation](#1️⃣4️⃣-bit-manipulation) | O(1) / O(1) |
-| — | [Complexity Cheat Sheet](#-complexity-cheat-sheet) | — |
-| — | [Pattern Combinations](#-pattern-combinations) | — |
-| — | [Decision Framework](#-problem-solving-decision-framework) | — |
+| 1 | [Two Pointers](#two-pointers) | O(n) / O(1) |
+| 2 | [Sliding Window](#sliding-window) | O(n) / O(k) |
+| 3 | [Fast & Slow Pointers](#fast-and-slow-pointers) | O(n) / O(1) |
+| 4 | [Prefix Sum](#prefix-sum) | O(n) / O(n) |
+| 5 | [Hashing](#hashing) | O(n) / O(n) |
+| 6 | [Monotonic Stack](#monotonic-stack) | O(n) / O(n) |
+| 7 | [Binary Search](#binary-search) | O(log n) / O(1) |
+| 8 | [DFS](#depth-first-search) | O(V+E) / O(V) |
+| 9 | [BFS](#breadth-first-search) | O(V+E) / O(V) |
+| 10 | [Heap / Priority Queue](#heap-and-priority-queue) | O(n log k) / O(k) |
+| 11 | [Backtracking](#backtracking) | O(2^n) / O(n) |
+| 12 | [Union Find](#union-find) | O(α(n)) / O(n) |
+| 13 | [Dynamic Programming](#dynamic-programming) | O(n²) / O(n²) |
+| 14 | [Bit Manipulation](#bit-manipulation) | O(1) / O(1) |
+| — | [Complexity Cheat Sheet](#complexity-cheat-sheet) | — |
+| — | [Pattern Combinations](#pattern-combinations) | — |
+| — | [Decision Framework](#problem-solving-decision-framework) | — |
 
 ---
 
-## 1️⃣ Two Pointers
+## Two pointers
+
+Java example · [ThreeSumClosest](src/twopointer/ThreeSumClosest.java)
 
 **Idea:** Use two indices that traverse the data structure from different directions or at different speeds to reduce nested loops from O(n²) to O(n).
 
@@ -76,7 +78,9 @@ while (left < right) {
 
 ---
 
-## 2️⃣ Sliding Window
+## Sliding window
+
+Java example · [LongestSubstringWithoutRepeatingCharacters](src/slidingwindow/LongestSubstringWithoutRepeatingCharacters.java)
 
 **Idea:** Convert nested loops O(n²) into a single loop O(n) by maintaining a "window" of elements that satisfies a certain condition.
 
@@ -121,7 +125,9 @@ for (int right = 0; right < arr.length; right++) {
 
 ---
 
-## 3️⃣ Fast & Slow Pointers (Floyd's Cycle Detection)
+## Fast and slow pointers
+
+Java example · [LinkedListCycle](src/linkedlist/cycles/LinkedListCycle.java)
 
 **Idea:** Use two pointers moving at different speeds — typically `1x` (slow) and `2x` (fast). If a cycle exists, they will eventually meet.
 
@@ -164,7 +170,9 @@ return false;
 
 ---
 
-## 4️⃣ Prefix Sum
+## Prefix sum
+
+Java example · [FindPivotIndex](src/arrays/prefix/FindPivotIndex.java)
 
 **Idea:** Precompute cumulative sums so any range sum query can be answered in O(1) instead of O(n).
 
@@ -213,7 +221,9 @@ for (int num : nums) {
 
 ---
 
-## 5️⃣ Hashing (HashMap / HashSet)
+## Hashing
+
+Java example · [TwoSum](src/hashing/TwoSum.java)
 
 **Idea:** Use a Hash Table to store data for O(1) average time complexity lookups, inserts, and deletions.
 
@@ -267,7 +277,9 @@ for (int num : nums) {
 
 ---
 
-## 6️⃣ Monotonic Stack
+## Monotonic stack
+
+Java example · [SmallestSubsequenceOfDistinctCharacters](src/stack/monotonic/SmallestSubsequenceOfDistinctCharacters.java)
 
 **Idea:** Maintain a stack that is always sorted (monotonically increasing or decreasing). Elements are popped when the monotonic property is violated, which is exactly when we find the "next greater/smaller" answer.
 
@@ -311,7 +323,9 @@ for (int i = 0; i < nums.length; i++) {
 
 ---
 
-## 7️⃣ Binary Search
+## Binary search
+
+Java example · [KokoEatingBananas](src/binarysearch/answer/KokoEatingBananas.java)
 
 **Idea:** Divide the search space in half at every step. Reduces time from O(n) to O(log n). Requires the search space to be sorted or have a **monotonic property**.
 
@@ -371,7 +385,9 @@ while (lo <= hi) {
 
 ---
 
-## 8️⃣ Depth First Search (DFS)
+## Depth first search
+
+Java example · [NumberOfClosedIslands](src/graph/traversal/NumberOfClosedIslands.java)
 
 **Idea:** Explore as far as possible along each branch before backtracking. Uses a **Stack** (explicit or via recursion call stack).
 
@@ -433,7 +449,9 @@ void dfs(char[][] grid, int r, int c) {
 
 ---
 
-## 9️⃣ Breadth First Search (BFS)
+## Breadth first search
+
+Java example · [NumberOfProvinces](src/graph/traversal/NumberOfProvinces.java)
 
 **Idea:** Explore all neighbor nodes at the current level before moving to the next level. Uses a **Queue** (FIFO).
 
@@ -499,7 +517,9 @@ while (!q.isEmpty()) {
 
 ---
 
-## 🔟 Heap / Priority Queue
+## Heap and priority queue
+
+Java example · [MedianFromDataStreamOptimal](src/heap/MedianFromDataStreamOptimal.java)
 
 **Idea:** A heap maintains the min (or max) element at the top in O(1), with O(log n) insert and delete. Java's `PriorityQueue` is a **min heap** by default.
 
@@ -547,7 +567,9 @@ for (int num : nums) {
 
 ---
 
-## 1️⃣1️⃣ Backtracking
+## Backtracking
+
+Java example · [NQueens](src/recursion/backtracking/NQueens.java)
 
 **Idea:** Build candidates for the solution incrementally and **abandon** a candidate ("backtrack") as soon as it cannot lead to a valid solution.
 
@@ -591,7 +613,9 @@ void backtrack(int start, List<Integer> path,
 
 ---
 
-## 1️⃣2️⃣ Union Find (Disjoint Set Union)
+## Union find
+
+Java example · [CountTheNumberOfCompleteComponents](src/graph/unionfind/CountTheNumberOfCompleteComponents.java)
 
 **Idea:** Efficiently track which elements belong to the same connected component. Supports **union** (merge two components) and **find** (which component does this element belong to).
 
@@ -645,7 +669,9 @@ boolean union(int x, int y) {
 
 ---
 
-## 1️⃣3️⃣ Dynamic Programming (DP)
+## Dynamic programming
+
+Java example · [MinimumXORPathInAGrid](src/dp/grid/MinimumXORPathInAGrid.java)
 
 **Idea:** Break a complex problem into simpler overlapping subproblems, solve each once, and store results to avoid recomputation.
 
@@ -708,7 +734,9 @@ int solve(int n) {
 
 ---
 
-## 1️⃣4️⃣ Bit Manipulation
+## Bit manipulation
+
+Java example · [LongestSubsequenceWithNonZeroBitwiseXOR](src/bitmanipulation/LongestSubsequenceWithNonZeroBitwiseXOR.java)
 
 **Idea:** Manipulate bits directly using bitwise operators. Often provides O(1) solutions for problems that seem to require O(n).
 
@@ -770,7 +798,7 @@ int complement = n ^ mask;
 
 ---
 
-## 📊 Complexity Cheat Sheet
+## Complexity cheat sheet
 
 | Algorithm / Pattern | Avg Time | Worst Time | Space |
 |---------------------|----------|------------|-------|
@@ -795,7 +823,7 @@ int complement = n ^ mask;
 
 ---
 
-## 🔗 Pattern Combinations
+## Pattern combinations
 
 > Most interview problems are **combinations** of 2 or more patterns. Recognizing the combination is the key skill.
 
@@ -816,7 +844,7 @@ int complement = n ^ mask;
 
 ---
 
-## 🧠 Problem-Solving Decision Framework
+## Problem solving decision framework
 
 ### Step 1 — Clarify
 - What are the constraints? (size, value range, sorted?)
@@ -881,4 +909,4 @@ Linked list cycle / middle?
 
 ---
 
-*Last updated: March 2026 | github.com/mhnuk2007 | leetcode.com/mhnuk2007*
+[Back to the top](#table-of-contents)
